@@ -10,7 +10,9 @@
         "console": false,
         "extrakey": true,
         "mousekey": true,
-        "nkro": true
+        "nkro": true,
+        "encoder": true,
+        "encoder_map": true
     },
     "matrix_pins": {
         "direct": [
@@ -20,7 +22,7 @@
         ]
     },
     "processor": "RP2040",
-    "url": "",
+    "url": "https://github.com/QEStudios/MP-102",
     "usb": {
         "device_version": "1.0.0",
         "pid": "0x0000",
@@ -45,7 +47,6 @@
         }
     },
     "encoder": { 
-        "enabled": true,
         "rotary": [
             {"pin_a": "GP9", "pin_b": "GP21", "resolution": 4},
             {"pin_a": "GP9", "pin_b": "GP10", "resolution": 4},
