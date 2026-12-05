@@ -4,7 +4,7 @@ The MP-102 Macropad features 10 MX-compatible keys and 2 rotary encoders with op
 
 ## Ordering parts
 
-The MP-102 was designed to be built on a budget of around $35 AUD, using cheap parts ordered from China. I've put the relevant purchase links here as well as in the `Layout and BOM.xlsx` file, but all of the parts are generic and can be bought from wherever you find easiest (or cheapest).
+The MP-102 was designed to be built on a budget of around $35 AUD, using cheap parts ordered from China. I've put the relevant purchase links here as well as in the [`layout-and-bom.xlsx`](other/layout-and-bom.xlsx) file, but all of the parts are generic and can be bought from wherever you find easiest (or cheapest).
 
 I ordered the Hot Melt Inserts from the link provided quite a while before I started this project, so I didn't personally factor this cost into the price of my own build of the MP-102.
 
@@ -45,13 +45,13 @@ You will also need 10 pcs M2 x 12 bolts and 8 pcs M2 nuts.
 
 ### 3D Prints
 
-All 3D model files can be found in the `3D Models` folder in this repository.
+All 3D model files can be found in the [`3d-models/`](3d-models/) folder in this repository.
 
-You might want to first print out `USB C Test Piece.stl` and make sure that your USB cable fits through the hole, as this is the size of the opening to the USB C port on the Pico.
+You might want to first print out [`usb-c-test-piece.stl`](/3d-models/usb-c-test-piece.stl) and make sure that your USB cable fits through the hole, as this is the size of the opening to the USB C port on the Pico.
 
 There are two different files for the knobs, one with 0.1mm tolerences and one with 0.2mm tolerences. I recommend printing both and choosing the one which fits better for you. You can also use the horizontal expansion setting in your slicer to fine-tune this to your liking.
 
-All files (excluding `USC C Test Piece.stl`) need to be printed only once, apart from the knob file (either `Knob 0.1mm Clearance.stl` or `Knob 0.2mm Clearance.stl`), which you need to print 2 of.
+All files (excluding [`usb-c-test-piece.stl`](3d-models/usb-c-test-piece.stl)) need to be printed only once, apart from the knob file (either [`knob-0.1mm-clearance.stl`](3d-models/knob-0.1mm-clearance.stl) or [`knob-0.2mm-clearance.stl`](3d-models/knob-0.2mm-clearance.stl), which you need to print 2 of.
 
 The top part of the case should slide onto the bottom part of the case. You'll be inserting the brass inserts into the two holes on the underside of the top part of the case, so ensure your tolerances are correct for that.
 
@@ -59,15 +59,15 @@ If you opt to print your own keycaps, you'll have to make sure they are MX-compa
 
 ### PCB
 
-The PCB was designed in KiCad 7, and the project files for the PCB can be found in the `PCB` folder in this repository.
+The PCB was designed in KiCad 7, and the project files for the PCB can be found in the [`pcb/`](pcb/) folder in this repository.
 
-The gerber files have been included in the `PCB/gerbers` folder, generated using KiCad 7. You can re-generate them yourself from the KiCad project files if you want, but the provided gerbers should work fine.
+The gerber files have been included in the [`pcb/gerbers/`](pcb/gerbers/) folder, generated using KiCad 7. You can re-generate them yourself from the KiCad project files if you want, but the provided gerbers should work fine.
 
 I ordered the PCBs from JLCPCB due to their very low price and shipping costs, but you can use whichever fab house you prefer. The board is under 100x100mm and has no special production requirements, to make it as affordable as possible.
 
 Make sure to order the PCB with a thickness of 1.6mm as the case was designed for a PCB of that size.
 
-## Flashing The Firmware (DO THIS FIRST!)
+<h2 id="flashing-the-firmware">Flashing The Firmware (DO THIS FIRST!)</h2>
 
 Because the case obstructs physical access to the Pico, you will need to flash it with firmware *before* you assemble the macropad. I use [QMK](https://qmk.fm/) as the firmware, which lets you reprogram the macropad without needing physical access to the Pico's board, so all subsequent reprogramming can be done without opening up the macropad.
 
@@ -95,7 +95,7 @@ If you want to modify the QMK definitions to change keybinds and such, you shoul
 
 1. Install QMK by following [this guide](https://docs.qmk.fm/newbs_getting_started).
 
-2. Copy the `mp102/` directory from the `firmware/` folder in this repository into your QMK firmware folder's `keyboards/` directory.
+2. Copy the [`mp102/`](firmware/mp102/) directory from the `firmware/` folder in this repository into your QMK firmware folder's `keyboards/` directory.
 
 3. **If on Linux:** Run `qmk flash -kb mp102 -km default` in your terminal.
 
@@ -141,7 +141,7 @@ You can then push the knobs onto the encoder shafts, and put feet onto the macro
 
 ## Usage
 
-The key mapping on the macropad is different depending on [which keymap you flashed](#flashing-the-firmware-do-this-first):
+The key mapping on the macropad is different depending on [which keymap you flashed](#flashing-the-firmware):
 
 <details open>
 <summary id="default-keymap"><code>default</code></summary>
@@ -209,7 +209,7 @@ This is an alternate version of the [`osu-mania` keymap](#osu-mania-keymap) whic
 
 ## Contributing
 
-*If you choose to contribute, you agree to your work being licensed according to the [Licenses](#licenses) section of this README.*
+*If you choose to contribute, you agree to your work being licensed according to the [Licences](#licences) section of this README.*
 
 If you found an issue with this project, feel free to [create an issue](https://github.com/QEStudios/MP-102/issues) on github.
 
@@ -217,8 +217,8 @@ If you would like a custom keymap you created to be added to this repository, [c
 
 ## Licences
 
-The firmware (everything in the [firmware/](firmware/) directory) for this project is licensed under [GPL-2.0-or-later](LICENSES/GPL-2.0-or-later.txt), as per the [QMK license](https://qmk.fm/licence).
+The firmware (everything in the [`firmware/`](firmware/) directory) for this project is licensed under [GPL-2.0-or-later](LICENSES/GPL-2.0-or-later.txt), as per the [QMK license](https://qmk.fm/licence).
 
-Everything else in this repository (including everything in the [pcb/](pcb/), [3d-models/](3d-models/) and [other/](other/) directories, and this README), is licensed under [CERN-OHL-W-2.0](LICENSES/CERN-OHL-W-2.0.txt).
+Everything else in this repository (including everything in the [`pcb/`](pcb/), [`3d-models/`](3d-models/) and [`other/`](other/) directories, and this README), is licensed under [CERN-OHL-W-2.0](LICENSES/CERN-OHL-W-2.0.txt).
 
-You can find the full licence texts in the [LICENCES](LICENCES/) directory.
+You can find the full licence texts in the [`LICENCES/`](LICENCES/) directory.
