@@ -12,13 +12,13 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     /*
      *     Scroll     Volume
      *     (F23)      (MUTE)
-     * ┌─────┬─────┬─────┬─────┐
-     * │ F13 │GRAVE│ ESC │ENTER│
-     * ├─────┼─────┼─────┼─────┤
-     * │  D  │  F  │  J  │  K  │
-     * └─────┼─────┼─────┼─────┘
-     *       │ DN  │ UP  │
-     *       └─────┴─────┘
+     * +-----+-----+-----+-----+
+     * | F13 |GRAVE| ESC |ENTER|
+     * +-----+-----+-----+-----+
+     * |  D  |  F  |  J  |  K  |
+     * +-----+-----+-----+-----+
+     *       | DN  | UP  |
+     *       +-----+-----+
      */
     [0] = LAYOUT_ortho_4x3(
         KC_F13,   KC_GRV,   KC_ESC,   KC_ENT,

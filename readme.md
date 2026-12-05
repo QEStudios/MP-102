@@ -151,13 +151,13 @@ The `default` keymap has the following key configuration:
 ```
     Scroll     Volume
     (F23)       (F24)
-┌─────┬─────┬─────┬─────┐
-│ F13 │ F14 │ F15 │ F16 │
-├─────┼─────┼─────┼─────┤
-│ F17 │ F18 │ F19 │ F20 │
-└─────┼─────┼─────┼─────┘
-      │ F21 │ F22 │
-      └─────┴─────┘
++-----+-----+-----+-----+
+| F13 | F14 | F15 | F16 |
++-----+-----+-----+-----+
+| F17 | F18 | F19 | F20 |
++-----+-----+-----+-----+
+      | F21 | F22 |
+      +-----+-----+
 ```
 You can bind these F13-F24 keys to specific actions in your programs, or write an [AutoHotkey](https://www.autohotkey.com/) script to perform custom actions when you press a key.
 
@@ -173,13 +173,13 @@ The `osu-mania` keymap has the following key configuration:
 ```
     Scroll     Volume
     (F23)      (MUTE)
-┌─────┬─────┬─────┬─────┐
-│ F13 │GRAVE│ ESC │ENTER│
-├─────┼─────┼─────┼─────┤
-│  D  │  F  │  J  │  K  │
-└─────┼─────┼─────┼─────┘
-      │ UP  | DN  │
-      └─────┴─────┘
++-----+-----+-----+-----+
+| F13 |GRAVE| ESC |ENTER|
++-----+-----+-----+-----+
+|  D  |  F  |  J  |  K  |
++-----+-----+-----+-----+
+      | UP  | DN  |
+      +-----+-----+
 ```
 This keymap was designed for use in the game [osu!mania](https://osu.ppy.sh/), for people who prefer different keyswitches for Mania vs normal computer use. It shouldn't require any rebinding from the default keybinds in osu!mania. You can rebind F13 and F23 to your own custom macros if you want.
 
@@ -195,13 +195,13 @@ The `osu-mania-alt` keymap has the following key configuration:
 ```
     Scroll     Volume
     (F23)      (MUTE)
-┌─────┬─────┬─────┬─────┐
-│ F13 │GRAVE│ ESC │ENTER│
-├─────┼─────┼─────┼─────┤
-│  D  │ UP  | DN  │  K  │
-└─────┼─────┼─────┼─────┘
-      │  F  │  J  │
-      └─────┴─────┘
++-----+-----+-----+-----+
+| F13 |GRAVE| ESC |ENTER|
++-----+-----+-----+-----+
+|  D  | UP  | DN  |  K  |
++-----+-----+-----+-----+
+      |  F  |  J  |
+      +-----+-----+
 ```
 This is an alternate version of the [`osu-mania` keymap](#osu-mania-keymap) which moves the F and J keys to the bottom row. This might feel more ergonomic for some people.
 
